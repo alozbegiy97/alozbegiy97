@@ -1,3 +1,12 @@
+<p align="center">
+  <img
+    src="assets/al-ozbegiy-github-banner.png"
+    alt="Al Ozbegiy — Software Developer"
+    width="100%"
+  />
+</p>
+
+<br/>
 # Hi, I'm Al Ozbegiy 👋
 
 ### Python Developer | Telegram Bots | Web Development
