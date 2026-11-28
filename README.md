@@ -33,6 +33,14 @@ A full-stack food delivery platform with React, FastAPI, PostgreSQL, Docker, and
 
 ### 🎯 Current Focus
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=alozbegiy97&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=E3B341&text_color=C9D1D9&icon_color=E3B341" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alozbegiy97&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=E3B341&text_color=C9D1D9" />
+</p>
+
+
 - Building real-world applications
 - Developing Telegram bots and Mini Apps
 - Exploring modern web technologies
