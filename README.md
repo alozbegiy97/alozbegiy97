@@ -48,8 +48,6 @@ A full-stack food delivery platform with React, FastAPI, PostgreSQL, Docker, and
 </p>
 
 ## 📈 Contribution Activity
-
-
 <p align="center">
   <img
     src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alozbegiy97&bg_color=0D1117&color=E3B341&line=E3B341&point=FFFFFF&area=true&hide_border=true"
