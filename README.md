@@ -49,9 +49,15 @@ A full-stack food delivery platform with React, FastAPI, PostgreSQL, Docker, and
 
 ## 📈 Contribution Activity
 
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alozbegiy97&bg_color=0D1117&color=E3B341&line=E3B341&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alozbegiy97&bg_color=0D1117&color=E3B341&line=E3B341&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
 </p>
+
 
 
 - Building real-world applications
