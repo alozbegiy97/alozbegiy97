@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Al Ozbegiy 👋
 
-<!--
-**alozbegiy97/alozbegiy97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Telegram Bots | Web Development
 
-Here are some ideas to get you started:
+I build practical software products, Telegram bots, Mini Apps, and modern web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+
+- **Languages:** Python, JavaScript, TypeScript
+- **Backend:** aiogram, FastAPI
+- **Frontend:** React, Next.js
+- **Databases:** PostgreSQL, SQLAlchemy
+- **Tools:** Git, GitHub, Docker
+
+### 🚀 Featured Projects
+
+**[Telegram Task Manager](https://github.com/alozbegiy97/aiogram-task-manager)**
+
+A feature-rich Telegram bot with task management, smart reminders, recurring summaries, timezone support, and PostgreSQL.
+
+**[Food Delivery Osh](https://github.com/alozbegiy97/food-delivery-osh)**
+
+A full-stack food delivery platform with React, FastAPI, PostgreSQL, Docker, and Telegram Mini App.
+
+### 🎯 Current Focus
+
+- Building real-world applications
+- Developing Telegram bots and Mini Apps
+- Exploring modern web technologies
+- Turning ideas into useful products
+
+---
+
+*Building useful things, one project at a time.*
